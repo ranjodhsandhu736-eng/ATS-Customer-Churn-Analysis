@@ -1,0 +1,3 @@
+Dataset,Total_Records,Churn_No,Churn_Yes,Churn_Percentage
+Training,5634,4139,1495,26.53532126375577
+Testing,1409,1035,374,26.54364797728886
